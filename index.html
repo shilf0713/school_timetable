@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오늘수업 - 초중고 학교 시간표 및 급식 식단표 | seojoon</title>
+  <style>
+    :root {
+      --primary: #2563eb;
+      --primary-dark: #1e3a8a;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --bg-light: #f3f4f6;
+      --card-bg: #ffffff;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", Helvetica, Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: var(--text);
+      line-height: 1.65;
+      background-color: #ffffff;
+      word-break: keep-all;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+      color: #ffffff;
+      padding: 72px 20px;
+      text-align: center;
+    }
+    .icon {
+      font-size: 3.5em;
+      margin-bottom: 12px;
+    }
+    header h1 {
+      margin: 0 0 12px 0;
+      font-size: 2.1em;
+      font-weight: 800;
+    }
+    .tagline {
+      font-size: 1.1em;
+      opacity: 0.92;
+      max-width: 600px;
+      margin: 0 auto 28px auto;
+    }
+    .btn-google-play {
+      display: inline-block;
+      background-color: #000000;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1.05em;
+      border: 1px solid #333333;
+      transition: transform 0.2s, background-color 0.2s;
+    }
+    .btn-google-play:hover {
+      transform: translateY(-2px);
+      background-color: #111111;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 56px 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 1.7em;
+      font-weight: 700;
+      margin: 0 0 36px 0;
+      color: #111827;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .feature-card {
+      background-color: var(--bg-light);
+      padding: 28px 24px;
+      border-radius: 16px;
+      text-align: left;
+    }
+    .feature-card .emoji {
+      font-size: 1.8em;
+      margin-bottom: 10px;
+    }
+    .feature-card h3 {
+      margin: 0 0 10px 0;
+      color: var(--primary-dark);
+      font-size: 1.2em;
+    }
+    .feature-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.96em;
+    }
+    .theme-preview {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+    .contact-box {
+      margin-top: 56px;
+      background-color: var(--bg-light);
+      border-radius: 16px;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    .contact-box h2 {
+      margin: 0 0 12px 0;
+      font-size: 1.4em;
+      color: #111827;
+    }
+    .contact-box p {
+      margin: 6px 0;
+      color: var(--muted);
+      font-size: 0.96em;
+    }
+    .contact-box a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-box a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background-color: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 36px 20px;
+      font-size: 0.9em;
+    }
+    footer a {
+      color: #60a5fa;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.6em;
+      }
+      .container {
+        padding: 40px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="icon">📅</div>
+    <h1>오늘수업 - 초중고 학교 시간표 및 급식 식단표</h1>
+    <p class="tagline">
+      학교와 학급만 설정하면 오늘의 시간표와 급식 식단을 한눈에!<br>
+      초·중·고등학생을 위한 깔끔한 학교 생활 도우미입니다.
+    </p>
+    <a
+      href="https://play.google.com/store/apps/details?id=com.shilf.school_timetable_2"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="btn-google-play"
+    >
+      Google Play에서 다운로드
+    </a>
+  </header>
+
+  <main class="container">
+    <h2 class="section-title">주요 기능</h2>
+
+    <div class="features">
+      <div class="feature-card">
+        <div class="emoji">🏫</div>
+        <h3>간편한 학교·학급 시간표</h3>
+        <p>
+          재학 중인 초·중·고등학교와 학년·반만 설정하면 우리 반 시간표를 바로 불러와
+          언제든 쉽고 빠르게 확인할 수 있습니다.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="emoji">🍱</div>
+        <h3>오늘의 급식 식단표</h3>
+        <p>
+          설정된 학교의 급식 메뉴와 영양 정보를 한눈에 보여줘서
+          매일 점심·저녁 식단을 간편하게 확인할 수 있습니다.
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <div class="emoji">🎨</div>
+        <h3>다양한 색상 테마</h3>
+        <p>
+          여러 가지 색상 테마를 제공하여 내 취향과 분위기에 맞는 스타일로
+          앱 색상을 자유롭게 변경할 수 있습니다.
+        </p>
+        <div class="theme-preview" aria-hidden="true">
+          <span class="dot" style="background:#2563eb;"></span>
+          <span class="dot" style="background:#10b981;"></span>
+          <span class="dot" style="background:#f59e0b;"></span>
+          <span class="dot" style="background:#ec4899;"></span>
+          <span class="dot" style="background:#8b5cf6;"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-box">
+      <h2>Developer · Contact</h2>
+      <p>안녕하세요, 개인 개발자 <strong>seojoon</strong>입니다. 사용자에게 꼭 필요한 유용한 도구를 만듭니다.</p>
+      <p>앱 이용 중 문의사항이나 피드백이 있으시면 아래 이메일로 연락해 주세요.</p>
+      <p>Email: <a href="mailto:shilf0713+schooltime@gmail.com">shilf0713+schooltime@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 seojoon. All rights reserved.</p>
+    <p>
+      <a href="./privacy-policy.html">개인정보 처리방침 (Privacy Policy)</a> |
+      <a href="./app-ads.txt">app-ads.txt</a>
+    </p>
+  </footer>
+
+</body>
+</html>
